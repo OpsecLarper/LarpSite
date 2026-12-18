@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+game-site.zip
+.DS_Store
+Thumbs.db
+
+# >>> big files split by build.py (do not edit) >>>
+# These are uploaded as .partNNN pieces instead.
+# <<< big files split by build.py <<<
