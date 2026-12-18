@@ -1,4 +1,75 @@
 {
- "files": {},
+ "files": {
+  "games/1v1.lol.html": {
+   "mtime": 1797626866,
+   "partSize": 25165824,
+   "parts": 2,
+   "size": 38600173,
+   "type": "text/html"
+  },
+  "games/baldis-basics.html": {
+   "mtime": 1794366001,
+   "partSize": 25165824,
+   "parts": 2,
+   "size": 49694490,
+   "type": "text/html"
+  },
+  "games/bow-masters.html": {
+   "mtime": 1794359511,
+   "partSize": 25165824,
+   "parts": 2,
+   "size": 27568357,
+   "type": "text/html"
+  },
+  "games/crazy-cattle-3D.html": {
+   "mtime": 1794359513,
+   "partSize": 25165824,
+   "parts": 3,
+   "size": 52035023,
+   "type": "text/html"
+  },
+  "games/fnaf-3.html": {
+   "mtime": 1794359519,
+   "partSize": 25165824,
+   "parts": 2,
+   "size": 26263694,
+   "type": "text/html"
+  },
+  "games/fnaf-sister-location.html": {
+   "mtime": 1794359519,
+   "partSize": 25165824,
+   "parts": 3,
+   "size": 58482639,
+   "type": "text/html"
+  },
+  "games/little-alchemy-2.html": {
+   "mtime": 1794359525,
+   "partSize": 25165824,
+   "parts": 2,
+   "size": 27437947,
+   "type": "text/html"
+  },
+  "games/slope-3.html": {
+   "mtime": 1794359533,
+   "partSize": 25165824,
+   "parts": 2,
+   "size": 33821420,
+   "type": "text/html"
+  },
+  "games/slope.html": {
+   "mtime": 1794359533,
+   "partSize": 25165824,
+   "parts": 2,
+   "size": 25985716,
+   "type": "text/html"
+  },
+  "games/subway-surfers-beijing.html": {
+   "mtime": 1794359536,
+   "partSize": 25165824,
+   "parts": 2,
+   "size": 36793693,
+   "type": "text/html"
+  }
+ },
  "partSize": 25165824
 }

@@ -6,4 +6,14 @@ Thumbs.db
 
 # >>> big files split by build.py (do not edit) >>>
 # These are uploaded as .partNNN pieces instead.
+/games/1v1.lol.html
+/games/baldis-basics.html
+/games/bow-masters.html
+/games/crazy-cattle-3D.html
+/games/fnaf-3.html
+/games/fnaf-sister-location.html
+/games/little-alchemy-2.html
+/games/slope-3.html
+/games/slope.html
+/games/subway-surfers-beijing.html
 # <<< big files split by build.py <<<
